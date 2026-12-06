@@ -1,11 +1,3 @@
-<!--
-Final report skeleton for ECE1779 Fall 2026 (due December 5, 2026, 11:59 PM).
-Rules: Markdown only, at most 5,000 words, screenshots must render on GitHub.
-Remove every "TODO" block before submission. Detailed developer material lives in
-docs/DEVELOPER_GUIDE.md; link to it rather than copying it here.
-最终报告框架：提交前删除所有 TODO，正文不超过 5000 词。
--->
-
 # AgentHub: Reliable AI-Assisted Refund Support on Docker Swarm
 
 ## Video Demo

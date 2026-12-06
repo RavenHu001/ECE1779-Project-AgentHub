@@ -1,15 +1,8 @@
 # AI Interaction Record
 
-<!--
-Include 2–4 representative interactions that show the team's judgment.
-Prefer cases where AI output was wrong, incomplete, misleading or inapplicable
-and we verified, modified or replaced it. No word limit. Remove TODO blocks before submission.
-挑选 2–4 个能体现团队判断的交互，优先选 AI 出错或需要修改的例子。
--->
-
 The [README](README.md#ai-assistance--verification-summary) summarizes how AI was used and how we verified correctness. This file records representative interactions in detail.
 
-**Cloud deployment — Yuzhe Zou.** I used Codex to help debug deployment scripts for our two-node DigitalOcean cluster. I brought it observations from the running services and asked what could explain them and how I could test each explanation. I used offline tests to reproduce script behavior, then checked the parts that depended on the actual cluster before deciding whether to change the deployment.
+**Cloud deployment - Yuzhe Zou.** I used Codex to help debug deployment scripts for our two-node DigitalOcean cluster. I brought it observations from the running services and asked what could explain them and how I could test each explanation. I used offline tests to reproduce script behavior, then checked the parts that depended on the actual cluster before deciding whether to change the deployment.
 
 ## Example 1. Why did the health check miss the second worker?
 
